@@ -81,7 +81,7 @@ function deleteData(eventData) {
   delete dataMapping[eventData.chartId];
   delete quadtrees[eventData.chartId];
 
-  reply(null);
+  // reply(null);
 }
 
 /**
